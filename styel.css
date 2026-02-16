@@ -1,0 +1,28 @@
+a{
+    text-decoration: none;
+    color: white;
+}
+
+button{
+    position: relative;
+    margin-right: 10px;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+
+.categories{
+    display : grid;
+    grid-template-columns : 1fr 1fr;
+}
+
+.sneakers{
+    display: flex;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
